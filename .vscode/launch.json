@@ -1,0 +1,113 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "coreclr",
+      "request": "launch",
+      "name": "BookEfSingleEntityApp [http]",
+      "preLaunchTask": "BookEfSingleEntityApp (Project):Build",
+      "cwd": "${workspaceFolder}/BookEfSingleEntityApp",
+      "program": "${workspaceFolder}/BookEfSingleEntityApp/bin/Debug/net9.0/BookEfSingleEntityApp.dll",
+      "args": [],
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_CLI_UI_LANGUAGE": "en-US"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      },
+      "logging": {
+        "moduleLoad": false
+      },
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+https?://\\S",
+        "uriFormat": "http://localhost:5260"
+      }
+    },
+    {
+      "type": "coreclr",
+      "request": "launch",
+      "name": "BookEfSingleEntityApp [https]",
+      "preLaunchTask": "BookEfSingleEntityApp (Project):Build",
+      "cwd": "${workspaceFolder}/BookEfSingleEntityApp",
+      "program": "${workspaceFolder}/BookEfSingleEntityApp/bin/Debug/net9.0/BookEfSingleEntityApp.dll",
+      "args": [],
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_CLI_UI_LANGUAGE": "en-US"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      },
+      "logging": {
+        "moduleLoad": false
+      },
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+https?://\\S",
+        "uriFormat": "https://localhost:7174"
+      }
+    },
+    {
+      "type": "coreclr",
+      "request": "launch",
+      "name": "EfCore1stApp [http]",
+      "preLaunchTask": "EfCore1stApp (Project):Build",
+      "cwd": "${workspaceFolder}/EfCore1stApp",
+      "program": "${workspaceFolder}/EfCore1stApp/bin/Debug/net9.0/EfCore1stApp.dll",
+      "args": [],
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_CLI_UI_LANGUAGE": "en-US"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      },
+      "logging": {
+        "moduleLoad": false
+      },
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+https?://\\S",
+        "uriFormat": "http://localhost:5049"
+      }
+    },
+    {
+      "type": "coreclr",
+      "request": "launch",
+      "name": "EfCore1stApp [https]",
+      "preLaunchTask": "EfCore1stApp (Project):Build",
+      "cwd": "${workspaceFolder}/EfCore1stApp",
+      "program": "${workspaceFolder}/EfCore1stApp/bin/Debug/net9.0/EfCore1stApp.dll",
+      "args": [],
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_CLI_UI_LANGUAGE": "en-US"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      },
+      "logging": {
+        "moduleLoad": false
+      },
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+https?://\\S",
+        "uriFormat": "https://localhost:7058"
+      }
+    },
+    {
+      "name": "C#: Attach to .NET Process",
+      "type": "coreclr",
+      "request": "attach",
+      "logging": {
+        "moduleLoad": false
+      }
+    }
+  ]
+}

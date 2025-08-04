@@ -1,0 +1,271 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "EfcoreSoluction (Solution):Build",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "build",
+        "${workspaceFolder}/EfcoreSoluction.sln",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfcoreSoluction (Solution)"
+    },
+    {
+      "label": "EfcoreSoluction (Solution):Clean",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "clean",
+        "${workspaceFolder}/EfcoreSoluction.sln",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfcoreSoluction (Solution)"
+    },
+    {
+      "label": "EfcoreSoluction (Solution):Rebuild",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "build",
+        "${workspaceFolder}/EfcoreSoluction.sln",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo",
+        "/target:rebuild"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfcoreSoluction (Solution)"
+    },
+    {
+      "label": "BookEfSingleEntityApp (Project):Build",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "build",
+        "${workspaceFolder}/BookEfSingleEntityApp/BookEfSingleEntityApp.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "BookEfSingleEntityApp (Project)"
+    },
+    {
+      "label": "BookEfSingleEntityApp (Project):Clean",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "clean",
+        "${workspaceFolder}/BookEfSingleEntityApp/BookEfSingleEntityApp.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "BookEfSingleEntityApp (Project)"
+    },
+    {
+      "label": "BookEfSingleEntityApp (Project):Containerize",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "publish",
+        "${workspaceFolder}/BookEfSingleEntityApp/BookEfSingleEntityApp.csproj",
+        "-c",
+        "Release",
+        "--os",
+        "linux",
+        "--arch",
+        "x64",
+        "/property:GenerateFullPaths=true",
+        "/property:PublishProfile=DefaultContainer",
+        "/property:ContainerArchiveOutputPath=./"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "BookEfSingleEntityApp (Project)"
+    },
+    {
+      "label": "BookEfSingleEntityApp (Project):Publish",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "publish",
+        "${workspaceFolder}/BookEfSingleEntityApp/BookEfSingleEntityApp.csproj",
+        "-c",
+        "Release",
+        "--self-contained",
+        "true",
+        "/property:GenerateFullPaths=true"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "BookEfSingleEntityApp (Project)"
+    },
+    {
+      "label": "BookEfSingleEntityApp (Project):Rebuild",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "build",
+        "${workspaceFolder}/BookEfSingleEntityApp/BookEfSingleEntityApp.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo",
+        "/target:rebuild"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "BookEfSingleEntityApp (Project)"
+    },
+    {
+      "label": "EfCore1stApp (Project):Build",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "build",
+        "${workspaceFolder}/EfCore1stApp/EfCore1stApp.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfCore1stApp (Project)"
+    },
+    {
+      "label": "EfCore1stApp (Project):Clean",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "clean",
+        "${workspaceFolder}/EfCore1stApp/EfCore1stApp.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfCore1stApp (Project)"
+    },
+    {
+      "label": "EfCore1stApp (Project):Containerize",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "publish",
+        "${workspaceFolder}/EfCore1stApp/EfCore1stApp.csproj",
+        "-c",
+        "Release",
+        "--os",
+        "linux",
+        "--arch",
+        "x64",
+        "/property:GenerateFullPaths=true",
+        "/property:PublishProfile=DefaultContainer",
+        "/property:ContainerArchiveOutputPath=./"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfCore1stApp (Project)"
+    },
+    {
+      "label": "EfCore1stApp (Project):Publish",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "publish",
+        "${workspaceFolder}/EfCore1stApp/EfCore1stApp.csproj",
+        "-c",
+        "Release",
+        "--self-contained",
+        "true",
+        "/property:GenerateFullPaths=true"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfCore1stApp (Project)"
+    },
+    {
+      "label": "EfCore1stApp (Project):Rebuild",
+      "type": "process",
+      "command": "dotnet.exe",
+      "args": [
+        "build",
+        "${workspaceFolder}/EfCore1stApp/EfCore1stApp.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary;ForceNoAlign;",
+        "/nologo",
+        "/target:rebuild"
+      ],
+      "options": {
+        "env": {
+          "DOTNET_CLI_UI_LANGUAGE": "en-US"
+        }
+      },
+      "problemMatcher": "$msCompile",
+      "detail": "EfCore1stApp (Project)"
+    }
+  ]
+}
